@@ -1,0 +1,17 @@
+Welcome to the VoronV2.4 wiki and mod list.
+
+LDO Nitehawk USB toolhead board https://docs.ldomotors.com/en/voron/nitehawk-sb
+
+Phaetus rapido UHF with .6 nozzle https://www.phaetus.com/products/rapido-hotend?variant=45122834465045
+
+AWD setup https://docs.atinyshellscript.com/
+
+TMC autotune https://github.com/andrewmcgr/klipper_tmc_autotune
+
+Klippain Shake&Tune Module https://github.com/Frix-x/klippain-shaketune/tree/main
+
+Galileo2 Extruder https://github.com/JaredC01/Galileo2/tree/main
+
+BIGTREETECH TMC5160T Pro drivers https://www.amazon.com/gp/product/B09JS5YDQN/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1
+
+
